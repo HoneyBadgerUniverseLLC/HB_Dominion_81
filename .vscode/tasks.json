@@ -5,13 +5,26 @@
       "label": "Dominion: protocol tests",
       "type": "shell",
       "command": "make test",
-      "group": {"kind": "test", "isDefault": true},
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
       "problemMatcher": []
     },
     {
       "label": "Dominion: offline demo",
       "type": "shell",
       "command": "make demo",
+      "problemMatcher": []
+    },
+    {
+      "label": "Dominion: build native ZX81 program",
+      "type": "shell",
+      "command": "make native",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
       "problemMatcher": []
     }
   ]

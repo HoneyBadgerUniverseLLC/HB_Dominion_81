@@ -16,8 +16,9 @@ modified.
 
 ## Status
 
-Initial design and host-side protocol prototype. No native binary or
-physical network connection has been tested yet.
+Initial design, host-side protocol prototype and native Z80 title screen.
+The native code passes CPU-level emulation tests; full ZX81 and physical
+hardware tests are still pending.
 
 - [Architecture](docs/architecture.md)
 - [Hardware and references](docs/hardware.md)
@@ -25,6 +26,7 @@ physical network connection has been tested yet.
 - [Roadmap](docs/roadmap.md)
 
 Run the local protocol tests with `make test`. Try the offline gateway
-simulation with `make demo`.
+simulation with `make demo`. Build the Sinclair program with `make native`
+and follow [native development notes](firmware/z80/README.md).
 
 Honey Badger Universe LLC — GPLv3.
